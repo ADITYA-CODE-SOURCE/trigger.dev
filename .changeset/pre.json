@@ -19,6 +19,7 @@
     "@trigger.dev/sdk": "4.4.6"
   },
   "changesets": [
+    "agent-skills-bundled-in-sdk",
     "agent-skills",
     "ai-prompts",
     "ai-sdk-7-support",
@@ -39,9 +40,11 @@
     "chat-start-session-action-typed-client-data",
     "chat-transport-recreate-missing-session",
     "cli-deploy-skip-rewrite-timestamp",
+    "cli-dev-without-project",
     "cli-init-ai-tooling",
     "coerce-concurrency-key-to-string",
     "create-session-stop-continuation",
+    "custom-agent-loop-fixes",
     "dequeue-latency-histogram",
     "duplicate-task-ids",
     "env-vars-tracing-forceflush-typecheck",

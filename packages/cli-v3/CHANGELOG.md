@@ -1,5 +1,16 @@
 # trigger.dev
 
+## 4.5.0-rc.7
+
+### Patch Changes
+
+- `@trigger.dev/sdk` now bundles the Trigger.dev agent skills and a curated snapshot of the docs those skills reference. The skills that `trigger skills` installs into your coding agent read this content from node_modules, so the guidance your AI assistant follows is pinned to the SDK version installed in your project and stays current across upgrades instead of going stale until the next reinstall. ([#3937](https://github.com/triggerdotdev/trigger.dev/pull/3937))
+- Running a CLI command like `dev`, `deploy`, `preview`, or `update` before initializing a project no longer crashes with a raw `Cannot find matching package.json` stack trace. The CLI now detects the missing project and points you to `npx trigger.dev@latest init` instead. ([#3929](https://github.com/triggerdotdev/trigger.dev/pull/3929))
+- Updated dependencies:
+  - `@trigger.dev/build@4.5.0-rc.7`
+  - `@trigger.dev/core@4.5.0-rc.7`
+  - `@trigger.dev/schema-to-json@4.5.0-rc.7`
+
 ## 4.5.0-rc.6
 
 ### Patch Changes
